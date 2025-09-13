@@ -1,0 +1,39 @@
+body header{
+    font-size: larger;
+    font-style: italic;
+    color:blue;
+    text-shadow: 2px 2px 5px black;
+    display: flex ;
+    flex-direction: row-reverse;
+    padding: 5px;
+    box-shadow: 5px 5px 5px grey;
+}
+h1{
+    font-size: large;
+    font-style: italic;
+
+}
+#hero{
+    background-image: url("https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    height: 200vh;
+    border: 3px solid blue;
+    position: static;
+}
+#hero img{
+    width: 300px;
+    padding: 2%;
+    border-style: solid red;
+    border-radius: 789%;  
+    float: inline-start;
+}
+#hero h4{
+    color: beige;
+    
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
